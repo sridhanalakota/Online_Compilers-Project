@@ -1,0 +1,33 @@
+.body, html {
+    min-height: 100%;
+}
+
+body {
+    background: #f7f9fc;
+    color: #212529;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.output-box {
+    background: #f1f5fb;
+    border-radius: 8px;
+    padding: 1rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+textarea {
+    min-height: 320px;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.btn-primary {
+    letter-spacing: 0.02em;
+}
